@@ -1,3 +1,5 @@
+# Must run this script as an administrator
+
 # Bypass hardware requirements
 New-Item -Path "HKLM:\SYSTEM\Setup\LabConfig" -Force | Out-Null
 New-ItemProperty -Path "HKLM:\SYSTEM\Setup\LabConfig" -Name "BypassTPMCheck" -PropertyType DWORD -Value 1 -Force | Out-Null
